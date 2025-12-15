@@ -1,3 +1,4 @@
+# Feature update: improved enrollment system
 print("enrollment system")
 
 name = input("Full name:")
